@@ -103,6 +103,7 @@ function Hero({ headlineVariant, showImagery }) {
               <image-slot
                 id="hero-portrait"
                 shape="rect"
+                src="assets/hero-portrait.webp"
                 placeholder="Retrato de Camila — vertical 3:4"
               />
             </div>
@@ -214,6 +215,7 @@ function Solution({ showImagery }) {
               <image-slot
                 id="solution-process"
                 shape="rect"
+                src="assets/solution-process.webp"
                 placeholder="Bancada de trabalho · plantas, croquis, café"
                 style={{ width: '100%', height: '100%' }}
               />
